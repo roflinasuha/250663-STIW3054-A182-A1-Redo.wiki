@@ -17,3 +17,4 @@ YOUTUBE LINK :https://youtu.be/ITY62-9Dikc
 2) https://www.w3schools.com/java/java_inheritance.asp
 3) https://github.com/STIW3054-A182/Assignments
 4) https://javatutoring.com/calculate-electricity-bill-java-program/
+5) https://github.com/STIW3054-A182/Assignments/blob/master/carroll2005.pdf
